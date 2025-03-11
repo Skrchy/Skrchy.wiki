@@ -16,10 +16,10 @@
 
 ## **Composition V Inheritance**
 ### The major topic of this lecture was Inheritance Vs Composition. Some other concepts that were mixed in:
-## <ins>Polymorphism</ins> <ins>Dynamic Polymorphism</ins> (aka Run Time Polymorphism)
-<ins>Static Polymorphism</ins> (aka Compile Time Polymorphism)
-<ins>Overload</ins>
-<ins>Override</ins>
+## <ins>Polymorphism</ins> ### <ins>Dynamic Polymorphism</ins> (aka Run Time Polymorphism)
+### <ins>Static Polymorphism ### </ins> (aka Compile Time Polymorphism)
+### <ins>Overload</ins>
+### <ins>Override</ins>
 
 
 
