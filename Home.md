@@ -14,6 +14,12 @@
 ### **What is and when to use a Copy Constructor** 
 #### When a class requires us to create a copy constructor, this means the class is dealing with dynamic memory (pointers) and requires whats called a deep copy. A deep copy copies the values to the new object along with allocating any new memory necessary to ensure separate copies of the data. A shallow copy is when there is no dynamically allocated memory (no pointers) and we can simply let the system copy the values over to the new object without doing anything special. When a class manages dynamically allocated resources (like a pointer to memory allocated with new), the default copy constructor will perform a shallow copy. This causes multiple objects to share the same resource (like the same memory block), which leads to issues like double deletion when objects are destructed.
 
+## **Composition V Inheritance**
+### The major topic of this lecture was Inheritance Vs Composition. Some other concepts that were mixed in:
+## <ins>Polymorphism</ins> <ins>Dynamic Polymorphism</ins> (aka Run Time Polymorphism)
+<ins>Static Polymorphism</ins> (aka Compile Time Polymorphism)
+<ins>Overload</ins>
+<ins>Override</ins>
 
 
 
