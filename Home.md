@@ -7,7 +7,8 @@
 ####In a Fraction class, methods like add(), subtract(), or an overloaded + operator might be public, since these operations are intended to be used outside the class by users of the class.
 
 ### A **Private Method** is a method that can only be accessed from within the class where it is defined. No other part of the program, not even derived classes, can directly call a private method.
-## **Example:** In a Fraction class, you might have methods like lcd() (to find the least common denominator) or lcm() (to find the least common multiple). These methods are used internally by the + operator and are not meant to be accessed directly by the user.
+### **Example:** 
+####In a Fraction class, you might have methods like lcd() (to find the least common denominator) or lcm() (to find the least common multiple). These methods are used internally by the + operator and are not meant to be accessed directly by the user.
 
 ## <ins>Copy Constructors and Overloading the Assignment Operator</ins>
 ### **What is and when to use a Copy Constructor** 
